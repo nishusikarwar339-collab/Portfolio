@@ -1,0 +1,180 @@
+/* ..........laptop........... */
+@media screen and (min-width:768px) and (max-width:1024px) {
+   .progres{
+    margin: 10px;
+   }
+
+}
+
+
+/* ...........tablet.............. */
+
+@media screen and (min-width:425px) and (max-width:768px) {
+.fst-styl{
+    padding-top: 60px;
+    font-size: 48px;
+}
+
+
+.sml-profile{
+  width: 65%;
+  border-radius: 400px;
+  height: 250px;
+}
+.ns {
+    margin-top: -90px;
+    position: absolute ;
+    right: 60px;
+}
+
+.cards {
+ padding-left: 30px;
+}
+
+.card {
+ flex-basis: 46%;
+}
+
+.wraping{
+  flex-basis: 98%;
+}
+
+.conversation {
+flex-basis: 98%;
+}
+
+.name-email {
+margin-top: 50px;
+}
+
+input {
+  padding: 10px 60px;
+}
+
+.footerlines {
+  flex-basis: 48%;
+}
+
+.footer-items{
+    padding-left: 20px;
+}
+
+.getpadding{
+    padding-left: 20px !important;
+    margin-left: 20px !important;
+}
+
+
+
+}
+
+
+/* ...........mobile.............. */
+
+@media screen and (min-width:320px) and (max-width:425px) {
+.fst-styl{
+    padding-top: 60px;
+    font-size: 40px;
+}
+
+.view-btn{
+    display: flex;
+    gap: 15px;
+   flex-wrap: wrap;
+    justify-content: center;
+}
+
+.sizeing{
+    font-size: 17px;
+}
+
+.profiletext {
+margin-top: 0;
+gap: 30px;
+    flex-direction: column;
+}
+
+.sml-profile{
+  width: 65%;
+  border-radius: 400px;
+  height: 200px;
+}
+.ns {
+    margin-top: -90px;
+    position: absolute ;
+    right: 30px;
+}
+.profile-btn {
+    padding: 10px 25px;
+    border-radius: 55px;
+}
+
+.profile{
+    flex-basis: 48%;
+    padding: 10px;
+    margin-top: 10 !important;
+  padding-top: 0 !important;
+}
+
+.cards {
+ padding-left: 30px;
+ gap: 30px;
+}
+
+.card {
+ flex-basis: 90%;
+}
+
+.progres{
+    margin: 10px;
+   }
+
+.lft-rt {
+flex-basis: 90%;
+}
+
+.wraping{
+  flex-basis: 98%;
+}
+
+.date {
+    margin-top: 20px;
+  text-align: start;
+}
+
+.full-stack ul{
+    margin-top: 10px;
+padding: 0;
+}
+
+.conversation {
+flex-basis: 99%;
+}
+
+.name-email {
+margin-top: 50px;
+}
+
+input {
+  padding: 10px 25px;
+}
+
+.footerlines {
+  flex-basis: 98%;
+}
+
+ .footer-items{
+    padding-left: 20px;
+}
+
+.getpadding, .quickpadding{
+    padding-left: 20px !important;
+    margin-left: 20px !important;
+}
+
+.ending{
+  flex-basis: 98%;
+}
+
+
+}
